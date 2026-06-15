@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --color-brand-deep: #1A3B4C;
+  --color-brand-sand: #F5F0E6;
+  --color-brand-moss: #4A7C59;
+  --color-brand-amber: #E6A157;
+  --color-brand-terracotta: #C67A6D;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F5F0E6;
+  color: #1A3B4C;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth transitions */
+* {
+  transition-property: background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Neumorphic shadow classes */
+.neumorphic-flat-light {
+  background: #fcfcfc;
+  box-shadow: 4px 4px 10px #e0dad0, -4px -4px 10px #ffffff;
+}
+
+.neumorphic-flat-dark {
+  background: #14242d;
+  box-shadow: 4px 4px 10px #091217, -4px -4px 10px #1f3643;
+}
+
+.neumorphic-inset-light {
+  background: #f1ebd8;
+  box-shadow: inset 4px 4px 8px #dbd4c3, inset -4px -4px 8px #ffffff;
+}
+
+.neumorphic-inset-dark {
+  background: #0d1a21;
+  box-shadow: inset 4px 4px 8px #03080b, inset -4px -4px 8px #172c37;
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-panel-dark {
+  background: rgba(20, 36, 45, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(74, 124, 89, 0.2);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(74, 124, 89, 0.5);
+}

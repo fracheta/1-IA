@@ -1,0 +1,6 @@
+{
+  "name": "Fluxo",
+  "description": "Orçamento adaptativo, previsão de fluxo de caixa pessoal de 30/60/90 dias, simulador 'E se?' e trilhas gamificadas com IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
